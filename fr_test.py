@@ -95,8 +95,8 @@ def test_single_image(img_path):
 # Run the test
 if __name__ == "__main__":
     # Option 1: Test all images in a test directory
-    # test_recognition()
+    test_recognition()
     
     # Option 2: Test a specific image
     test_image_path = 'C:/Users/Dev/Desktop/faces/fela-anikulapo/fmmof94kndub1.jpg'
-    test_single_image(test_image_path)
+    # test_single_image(test_image_path)
